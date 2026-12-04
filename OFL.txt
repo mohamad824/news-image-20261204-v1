@@ -1,0 +1,14 @@
+Font attribution
+
+The glyph atlases in assets/ were rendered from the Liberation Serif,
+Liberation Sans, Noto Serif, Noto Sans and DejaVu font families. These fonts
+are distributed under the SIL Open Font License, Version 1.1 (OFL-1.1), which
+permits use, study, modification and redistribution subject to its conditions
+(the fonts themselves are not sold by themselves, and derivative fonts do not
+use the reserved font names).
+
+Full licence text: https://openfontlicense.org
+
+Liberation fonts © Red Hat, Inc. and contributors.
+Noto fonts © Google Inc. and contributors.
+DejaVu fonts © DejaVu contributors.
